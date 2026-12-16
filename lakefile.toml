@@ -1,5 +1,8 @@
 name = "sumbasics"
 version = "0.1.0"
+description = "Triangular-number definitions and examples for Lean 4"
+keywords = ["arithmetic", "mathematics"]
+license = "MIT"
 defaultTargets = ["SumBasics"]
 
 [[lean_lib]]
