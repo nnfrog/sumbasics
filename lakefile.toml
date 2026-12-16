@@ -1,0 +1,6 @@
+name = "sumbasics"
+version = "0.1.0"
+defaultTargets = ["SumBasics"]
+
+[[lean_lib]]
+name = "SumBasics"
